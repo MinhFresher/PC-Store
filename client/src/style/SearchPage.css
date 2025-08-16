@@ -1,0 +1,42 @@
+.search-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 100px;
+    font-family: sans-serif;
+    color: rgb(68, 22, 177);
+}
+.search-content h2{
+    font-size: 35px;
+}
+.search-content .gif-cute{
+    width: 400px;
+}
+.gif-cute img{
+    width: 100%;
+}
+.search-section {
+    text-align: center;
+}
+
+.search-section input {
+    padding: 30px 25px;
+    width: 1200px;
+    font-size: 20px;
+    border-radius: 45px;
+    border: 1px solid #ccc;
+}
+
+.results-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}

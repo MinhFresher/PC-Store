@@ -1,0 +1,92 @@
+.p-container{
+    display: flex;
+    flex-direction: column;
+    margin-top:80px;
+    align-items: center;
+    width: 80%;
+    margin-left: 100px;
+    background-color: white;
+}
+
+.form-product{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border: 3px solid rgb(82, 33, 197);
+    padding: 30px 0;
+    border-radius: 15px;
+}
+
+.info-input{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    padding: 0 20px;
+}
+.info-input input{
+    padding: 10px 20px;
+    width: 300px;
+    height: 50px;
+}
+
+
+.interaction {
+    display: flex;
+    gap: 10px;
+    margin-top:30px;
+}
+
+.interaction button{
+    padding: 15px 30px;
+    background-color: rgb(136, 185, 228);
+    border:none;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+}
+.interaction button:hover{
+    background-color:orange;
+    border: none;
+    transform: scale(1.05);
+}
+
+.product-table{
+    margin-bottom: 50px;
+    font-family: arial Narrow;
+}
+.product-table .config-button{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+.product-table .edit-btn{
+    padding: 8px 25px;
+    background-color: orange;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.product-table .delete-btn{
+    padding: 8px 20px;
+    background-color: rgb(255, 0, 0);
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+.product-table .edit-btn:hover{
+    background-color: darkgoldenrod;
+}
+.product-table .delete-btn:hover{
+    background-color: darkred;
+}
+
+.config-button button:active{
+    transform: scale(1.1);
+}
+
+.form-product select{
+    width:300px;
+}

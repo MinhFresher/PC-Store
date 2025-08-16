@@ -1,0 +1,149 @@
+.product-information{
+    margin-top: 180px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    width: 95%;
+    background-color: white;
+    border-radius: 5px;
+    color: #19083D;
+    justify-content: space-around;
+}
+
+.product-image{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+.main-image{
+    max-width: 400px;
+    cursor: pointer;
+}
+.small-image img{
+    width: 100px;
+    cursor: pointer;
+}
+
+.detail-menu{
+    display: flex;
+    flex-direction: column;
+    max-width: 700px;
+    width: 100%;
+}
+.detail-menu p {
+    margin: 0;
+}
+.detail-menu .price{
+    padding-top: 50px;
+    font-size:20px;
+    font-weight: bold;
+    color:rgb(140, 140, 140);
+    text-decoration: line-through;
+}
+.detail-menu .price-dis{
+    font-size:30px;
+    font-weight: bold;
+    color: red;
+}
+
+.btn-group{
+    display: flex;
+    padding-top: 30px;
+    justify-content: space-around;
+    gap: 10px;
+}
+.btn-group button{
+    width: 100%;
+    height: 80px;
+    padding: 5px;
+    border-radius: 5px;
+    border:none;
+    color: white;
+    background-color: blue;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.btn-group .order-btn{
+    background-color: red;
+}
+
+.btn-group button:hover{
+    background-color: darkblue;
+}
+.btn-group .order-btn:hover{
+    background-color: darkred;
+}
+.btn-group button:active{
+    transform: scale(1.05);
+}
+
+.special{
+    display: flex;
+    flex-direction: column;
+    padding-top: 60px;
+}
+.voucher img{
+    max-width: 300px;
+    padding:10px;
+}
+
+.technical-info{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    gap: 20px;
+}
+
+.introduce{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    padding:20px;
+    align-items: center;
+    border-radius: 10px;
+}
+.nameProduct{
+    font-weight: bold;
+    font-size:20px;
+}
+.introduce img{
+    width:50%;
+}
+.introduce .finalAd{
+    width: 100%;
+}
+.tech-table{
+    background-color: white;
+    height: auto;
+    border-radius: 5px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+  
+th {
+    background-color: #19083D;
+    color: white;
+    padding: 20px 30px;
+    text-align: center;
+    font-size: 16px;
+    width: 250px;
+}
+
+td {
+    padding: 15px 20px;
+    border: 1px solid #19083D;
+    text-align: center;
+    font-size: 15px;
+    color: #333;
+}
+
+
+  

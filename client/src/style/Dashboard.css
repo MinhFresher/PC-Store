@@ -1,0 +1,211 @@
+.Header{
+    display: flex;
+    align-items: center;
+    background-color: rgb(160, 210, 252);
+    width: 100%;
+    left: 0;
+    top: 0;
+    justify-content: space-around;
+    position: fixed;
+    color: #19083D;
+    gap: 50%;
+    flex-grow: 1;
+}
+
+.Header .logo{
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+}
+.Header .logo img{
+    width: 65px;
+}
+
+.profile-image{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 200px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+.profile-image img{
+    width: 50px;
+}
+.user-info1{
+    display: flex;
+    flex-direction: column
+}
+.nameUser {
+    gap: 10px;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    align-items:baseline;
+}
+.nameUser p {
+    margin: 0; /* Remove any margins between the <p> tags */
+    padding: 0;
+    font-size: 11px;
+}
+.nameUser .name-log{
+    font-size: 15px;
+    font-weight: bold;
+}
+.Role{
+    padding: 0;
+    margin: 0;
+    font-size: 12px;
+}
+
+.side-bar{
+    display: flex;
+    left: 0;
+    flex-direction: column;
+    position: fixed;
+    margin-top: 80px;
+}
+.side-bar img{
+    width: 35px;
+}
+.item-bar{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding:20px 30px;
+    background-color:rgb(190, 219, 255);
+    cursor: pointer;
+}
+.item-bar a{
+    text-decoration: none;
+    color: black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.item-bar:hover{
+    background-color:rgb(155, 180, 210);
+    transform: scale(1.05)
+}
+.item-bar:active{
+    background-color: orange;
+}
+
+.observation{
+    width: 80%;
+    margin-left: 80px;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+.ob-detail{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.manage-detail{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:#ff9f10 ;
+    color: white;
+    width: 300px;
+    padding: 10px;
+    font-weight: bold;
+}
+.manage-detail p{
+    padding: 0;
+    margin: 0;
+}
+.manage-detail img{
+    width: 50px;
+    padding: 10px;
+}
+.manage-detail .bold{
+    font-size: 35px;
+}
+
+.chart-section {
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 16px;
+    text-align: center;
+}
+.chart-section h3 {
+    color: #333;
+    font-size: 30px;
+}
+
+.watchover{
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+.Salary{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 30%;
+    gap: 10px;
+}
+.Salary p{
+    padding: 0;
+    margin: 0;
+    font-weight: bold;
+}
+.head-name{
+    font-size: 25px;
+    color: #4418a5;
+    font-weight: bold;
+}
+.salary-detail{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:5px;
+    color: #19083D;
+    border: 5px solid #113b4d;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.salary-detail p{
+    padding-bottom: 10px;
+}
+.salary-detail img{
+    width: 50px;
+    padding: 10px;
+}
+.revenue-image{
+    font-size: 50px;
+    padding: 10px;
+}
+
+.Famous{
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    border: 5px solid #e8a705e7;
+    border-radius: 10px;
+    background-color: #f4cd4e;
+}
+.list-contribute{
+    display: flex;
+    gap: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #19083D;
+}
+.list-user{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:0 10px;
+}
+.list-user img{
+    width: 250px;
+    border: 3px solid #ff8800;
+    border-radius: 10px;
+}

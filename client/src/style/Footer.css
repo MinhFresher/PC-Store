@@ -1,0 +1,69 @@
+.Footer{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    gap: 10px;
+    background-color:#19083D ;
+    padding:10px;
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    max-width: 200px;
+    width: 100%;
+    margin-bottom:20px;
+}
+.box a{
+    color: white;
+    text-decoration: none;
+    font-weight:300;
+}
+.box a:hover{
+    background-color: rgba(128, 128, 128, 0.557);
+    text-decoration: underline;
+}
+
+.information{
+    display: flex;
+    flex-direction: column;
+    left: 0;
+    margin:0;
+}
+.Delivery-method{
+    display: flex;
+    justify-content: space-around;
+    max-width: 200px;
+    width: 100%;
+    gap:2px;
+}
+.Delivery-method img{
+    width: 50px;
+    background-color: white;
+} 
+.payment-method{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 200px;
+    width: 100%;
+    gap: 2px;
+}
+.payment-method img{
+    width: 45px;
+    max-height:20px;
+    background-color: white;
+}
+.cash{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    color: black;
+    justify-content: center;
+    max-width: 60px;
+    max-height: 20px;
+    font-size: 10px;
+}

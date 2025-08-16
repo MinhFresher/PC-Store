@@ -1,0 +1,99 @@
+.profile-management{
+    display: flex;
+    margin-top: 100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 90%;
+    gap: 50px;
+    justify-content: center;
+    padding-bottom:400px;
+}
+
+.user-taskbar{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: white;
+    font-size: 20px;
+    width: 30%;
+}
+.user-taskbar a{
+    text-decoration: none;
+    padding: 20px 30px;
+    color:#19083D;
+    text-align: center;
+}
+.user-taskbar a:hover{
+    background-color: #19083D;
+    color: white;
+    font-weight: bold;
+    transform: scale(1.05);
+}
+
+.information-manage{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    width: 100%;
+    padding: 10px 30px;
+}
+
+.userName{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.gender{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+.gender input{
+    width: 100px;
+}
+
+.phone{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.email{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.save-btn{
+    text-align: center;
+}
+.save{
+    width: 300px;
+    text-align: center;
+    padding: 15px ;
+    background-color: rgb(211, 66, 66);
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+.save:hover{
+    background-color: rgb(202, 0, 0);
+}
+.save:active{
+    transform: scale(1.05);
+}
+
+.order-table button{
+    padding: 15px 30px;
+    background-color: red;
+    border: none;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+.order-table button:hover{
+    background-color: darkred;
+}
+.order-table button:active{
+    transform: scale(1.05);
+}

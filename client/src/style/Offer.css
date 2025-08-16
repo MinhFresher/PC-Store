@@ -1,0 +1,17 @@
+.box-product{
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    background-image: url("/background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 180px;
+    
+}   
+
+.product-offer{
+    display: flex;
+    justify-content: space-around;
+    gap:10px;
+    width: 100%;
+}

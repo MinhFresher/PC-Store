@@ -1,0 +1,136 @@
+.checkout-content {
+    display: flex;
+    gap:50px;
+    padding-bottom: 80px;
+}
+
+.customer-info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+.checkout-details{
+    display:flex;
+    flex-direction: column;
+    background: #ffffff;
+    border-radius: 8px;
+    align-items: center;
+    width: 500px;
+    gap: 10px;
+    padding: 20px 10px;
+}
+
+.checkout-details input {
+    width: 90%;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px 10px;
+}
+
+.place-order-btn,
+.checkout-btn {
+    background: #d83939;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: bold;
+    font-size: 20px;
+}
+.checkout-btn:active{
+    background-color: #45a049;
+}
+
+.place-order-btn:hover,
+.checkout-btn:hover {
+    background: darkred;
+}
+.deliver-info{
+    background-color: white;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 8px;
+    padding:20px 10px;
+    gap: 10px;
+    align-items: center;
+}
+.deliver{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+.deliver label{
+    font-size: 15x;
+    margin: 0;
+    padding: 0;
+    width: 120px;
+}
+.deliver input{
+    max-width: 15px;
+    padding: 0;
+    margin: 0;
+    background-color: #19083D;
+}
+.deliver-info input{
+    padding: 20px 0;
+    width: 90%;
+}
+.deliver-info .address{
+    border: 1px solid #19083D;
+    border-radius: 5px;
+    padding: 20px 5px;
+    border: 1px solid #ddd;
+}
+.tax{
+    display: flex;
+    background-color: white;
+    padding:0px 10px;
+    border-radius: 8px;
+    width: 500px;
+    justify-content: space-between;
+    color:#19083D;
+}
+.tax input{
+    width: 50px;
+}
+.checkout-summary {
+    display:flex;
+    flex-direction: column;
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    align-items: center;
+    width: 100%;
+    max-width: 250px;
+}
+
+.payment-method{
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+}
+.payment-method select{
+    width: 100%;
+    padding: 20px 10px;
+    font-size: 16px;
+}
+
+.checkout-form{
+    width: 100%;
+    max-width: 300px;
+}
+.summary{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 10px;
+    border-radius: 8px;
+}
+.summary h3{
+    color: #ed1f1f;
+}

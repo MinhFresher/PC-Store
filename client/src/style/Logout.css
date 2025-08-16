@@ -1,0 +1,7 @@
+.logout-btn{
+    padding: 10px 20px;
+    background-color: rgb(255, 0, 0);
+}
+.logout-btn:hover{
+    background-color: darkred;
+}

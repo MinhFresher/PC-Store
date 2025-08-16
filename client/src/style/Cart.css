@@ -1,0 +1,75 @@
+.cart-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width:95%;
+  margin-top: 180px;
+  text-align: center;
+  padding-bottom: 380px;
+}
+  
+.cart-table {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 0;
+}
+.cart-table thead th{
+  background-color: none;
+}
+.cart-table img{
+  width: 100px;
+  border-radius: 5px;
+}
+.cart-table td {
+  width: 100px;
+  margin: 0;
+  font-size: 15px;
+  border: none;
+}
+
+.remove-btn {
+  background-color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+.remove-btn img{
+  width: 20px;
+}
+
+.remove-btn:hover {
+  transform: scale(1.2);
+}
+
+/* Quantity buttons */
+.addminus {
+  background: #ffffff;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin: 0 5px;
+}
+
+.addminus:hover {
+  background: #b1b2b4;
+}
+
+.quantity {
+  font-weight: bold;
+  padding: 0 10px;
+}
+
+.checkout-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.checkout-btn:hover {
+  background: #218838;
+}

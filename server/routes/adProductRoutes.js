@@ -2,7 +2,7 @@ const express = require("express");
 const router = express.Router();
 const productController = require("../controllers/adProductController");
 
-// ➤ Product CRUD Routes
+// Product CRUD Routes
 router.get("/", productController.getAllProducts);
 router.post("/create", productController.createProduct);
 router.put("/update/:id", productController.updateProduct);

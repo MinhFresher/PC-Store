@@ -1,13 +1,13 @@
 const { sql, poolPromise } = require("../config/dbconfig");
 
-// ➤ Fetch All Products
+// Fetch All Products
 exports.getAllProducts = async () => {
     const pool = await poolPromise;
     const result = await pool.request().query("SELECT * FROM SanPham");
     return result.recordset;
 };
 
-// ➤ Create Product
+// Create Product
 exports.createProduct = async (productData) => {
     const pool = await poolPromise;
     const { TenSanPham, MoTa, GiaNhap, GiaBan, SoLuongKho, HinhAnh } = productData;
@@ -27,7 +27,7 @@ exports.createProduct = async (productData) => {
     return result;
 };
 
-// ➤ Update Product
+// Update Product
 exports.updateProduct = async (id, productData) => {
     const pool = await poolPromise;
     const { TenSanPham, MoTa, GiaNhap, GiaBan, SoLuongKho, HinhAnh } = productData;
@@ -49,7 +49,7 @@ exports.updateProduct = async (id, productData) => {
     return result;
 };
 
-// ➤ Delete Product
+// Delete Product
 exports.deleteProduct = async (id) => {
     const pool = await poolPromise;
     const result = await pool.request()

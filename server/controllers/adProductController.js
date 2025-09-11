@@ -1,6 +1,6 @@
 const Product = require("../models/adProduct");
 
-// ➤ Get All Products
+// Get All Products
 exports.getAllProducts = async (req, res) => {
     try {
         const products = await Product.getAllProducts();
@@ -11,7 +11,7 @@ exports.getAllProducts = async (req, res) => {
     }
 };
 
-// ➤ Create Product
+// Create Product
 exports.createProduct = async (req, res) => {
     try {
         await Product.createProduct(req.body);
@@ -22,7 +22,7 @@ exports.createProduct = async (req, res) => {
     }
 };
 
-// ➤ Update Product
+//  Update Product
 exports.updateProduct = async (req, res) => {
     const { id } = req.params;
     try {
